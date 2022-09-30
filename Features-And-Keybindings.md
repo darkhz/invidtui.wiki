@@ -13,6 +13,7 @@ The following operations apply for the listed results:
 
 - [Play Audio](#audio)
 - [Play Video](#video)
+- [Load Video/Playlist From URL/ID](#load-videoplaylist-from-url-or-id)
 - [Show Link](#link-popup)
 - [Show Download Options](#downloads)
 - [Show Download Progress](#download-progress)
@@ -31,6 +32,7 @@ In addition to the above keybindings, the following operations apply for the lis
 
 - [Play Audio](#audio)
 - [Play Video](#video)
+- [Load Video/Playlist From URL/ID](#load-videoplaylist-from-url-or-id)
 - [Show Playlist](#playlist)
 - [Show Link](#link-popup)
 - [Show Download Progress](#download-progress)
@@ -97,6 +99,7 @@ For the results listed in the video sub-page, the following operations apply:
 
 - [Play Audio](#audio)
 - [Play Video](#video)
+- [Load Video/Playlist From URL/ID](#load-videoplaylist-from-url-or-id)
 - [Show Comments](#comments)
 - [Show Link](#link-popup)
 - [Show Channel](#channel)
@@ -113,6 +116,7 @@ For the results listed in the playlist sub-page, the following operations apply:
 
 - [Play Audio](#audio)
 - [Play Video](#video)
+- [Load Video/Playlist From URL/ID](#load-videoplaylist-from-url-or-id)
 - [Show Playlist](#playlist)
 - [Show Link](#link-popup)
 - [Show Download Progress](#download-progress)
@@ -144,6 +148,7 @@ The following operations apply for the listed results:
 
 - [Play Audio](#audio)
 - [Play Video](#video)
+- [Load Video/Playlist From URL/ID](#load-videoplaylist-from-url-or-id)
 - [Show Link](#link-popup)
 - [Show Download Options](#downloads)
 - [Show Dashboard](#show-dashboard)
@@ -167,6 +172,7 @@ The following operations apply for the listed results:
 
 - [Play Audio](#audio)
 - [Play Video](#video)
+- [Load Video/Playlist From URL/ID](#load-videoplaylist-from-url-or-id)
 - [Show Link](#link-popup)
 - [Show Download Options](#downloads)
 - [Show Download Progress](#download-progress)
@@ -180,6 +186,7 @@ The following operations apply for the listed results:
 
 - [Play Audio](#audio)
 - [Play Video](#video)
+- [Load Video/Playlist From URL/ID](#load-videoplaylist-from-url-or-id)
 - [Show Playlist](#playlist)
 - [Show Link](#link-popup)
 - [Show Download Progress](#download-progress)
@@ -195,6 +202,7 @@ In addition to the above keybinding, the following operations apply for the list
 
 - [Play Audio](#audio)
 - [Play Video](#video)
+- [Load Video/Playlist From URL/ID](#load-videoplaylist-from-url-or-id)
 - [Show Link](#link-popup)
 - [Show Download Options](#downloads)
 - [Show Download Progress](#download-progress)
@@ -233,6 +241,7 @@ The following operations apply for the listed results:
 
 - [Play Audio](#audio)
 - [Play Video](#video)
+- [Load Video/Playlist From URL/ID](#load-videoplaylist-from-url-or-id)
 - [Show Download Options](#downloads)
 - [Show Download Progress](#download-progress)
 - [Cancel Loading](#cancel-loading)
@@ -261,6 +270,12 @@ To load video into your current play queue, press <kbd>v</kbd>. To load and imme
 
 ## Comments
 To view comments for a selected entry, press <kbd>Shift</kbd>+<kbd>c</kbd>. To show/hide comment trees, press <kbd>Space</kbd>.
+
+## Load video/playlist from URL or ID
+Press <kbd>b</kbd> to load audio or <kbd>B</kbd> to load video.
+An inputbox will show, where you can type the URL/ID.
+
+Press <kbd>Enter</kbd> to load it.
 
 ## Link Popup
 To display a Youtube and Invidious link to the selected entry, whether it may be a video, playlist or channel, press <kbd>;</kbd>.
