@@ -11,6 +11,7 @@ The supported command-line options are listed below. Click on each option to see
 - [--play-video](#play): Specify video/playlist URL or ID to play video from.
 - [--search-channel](#search):  Search for a channel.
 - [--search-playlist](#search):  Search for a playlist.
+- [--show-instances](#show-instances): Show a list of available instances.
 - [--search-video](#search):  Search for a video.
 - [--token](#token):  Specify an authorization token.
 - [--token-link](#token):  Display a link to the token generation page.
@@ -48,6 +49,9 @@ To load URLs/IDs from within invidtui, go [here](https://github.com/darkhz/invid
 The **search-channel**, **search-playlist** and **search-video** options are meant to be used individually. Make sure the search queries are properly quoted.
 
 For example: `invidtui --search-video "linux"`
+
+#### show-instances
+This option can be used to list active Invidious instances.
 
 #### use-current-instance
 This option can be used in cases where a playlist file has to be loaded, but the URLs in the playlist point to a slow invidious instance. The playlist media can instead be retrieved from a fast instance (automatically selected by invidtui).

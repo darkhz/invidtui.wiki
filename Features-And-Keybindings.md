@@ -105,6 +105,7 @@ For the results listed in the video sub-page, the following operations apply:
 - [Show Channel](#channel)
 - [Show Download Options](#downloads)
 - [Show Download Progress](#download-progress)
+- [Show Instances](#show-instances)
 - [Show Dashboard](#show-dashboard)
 - [Add To Dashboard](#add-To-dashboard)
 - [Fetch More Results](#fetch-more-results)
@@ -120,6 +121,7 @@ For the results listed in the playlist sub-page, the following operations apply:
 - [Show Playlist](#playlist)
 - [Show Link](#link-popup)
 - [Show Download Progress](#download-progress)
+- [Show Instances](#show-instances)
 - [Show Dashboard](#show-dashboard)
 - [Fetch More Results](#fetch-more-results)
 - [Cancel Loading](#cancel-loading)
@@ -131,6 +133,7 @@ For the results listed in the channel sub-page, the following operations apply:
 - [Show Channel](#channel)
 - [Show Link](#link-popup)
 - [Show Download Progress](#download-progress)
+- [Show Instances](#show-instances)
 - [Show Dashboard](#show-dashboard)
 - [Add To Dashboard](#add-to-dashboard)
 - [Fetch More Results](#fetch-more-results)
@@ -151,6 +154,7 @@ The following operations apply for the listed results:
 - [Load Video/Playlist From URL/ID](#load-videoplaylist-from-url-or-id)
 - [Show Link](#link-popup)
 - [Show Download Options](#downloads)
+- [Show Instances](#show-instances)
 - [Show Dashboard](#show-dashboard)
 - [Fetch More Results](#fetch-more-results)
 - [Cancel Loading](#cancel-loading)
@@ -176,6 +180,7 @@ The following operations apply for the listed results:
 - [Show Link](#link-popup)
 - [Show Download Options](#downloads)
 - [Show Download Progress](#download-progress)
+- [Show Instances](#show-instances)
 - [Show Dashboard](#show-dashboard)
 - [Fetch More Results](#fetch-more-results)
 - [Cancel Loading](#cancel-loading)
@@ -190,6 +195,7 @@ The following operations apply for the listed results:
 - [Show Playlist](#playlist)
 - [Show Link](#link-popup)
 - [Show Download Progress](#download-progress)
+- [Show Instances](#show-instances)
 - [Show Dashboard](#show-dashboard)
 - [Fetch More Results](#fetch-more-results)
 - [Cancel Loading](#cancel-loading)
@@ -206,6 +212,7 @@ In addition to the above keybinding, the following operations apply for the list
 - [Show Link](#link-popup)
 - [Show Download Options](#downloads)
 - [Show Download Progress](#download-progress)
+- [Show Instances](#show-instances)
 - [Show Dashboard](#show-dashboard)
 - [Fetch More Results](#fetch-more-results)
 - [Cancel Loading](#cancel-loading)
@@ -244,6 +251,7 @@ The following operations apply for the listed results:
 - [Load Video/Playlist From URL/ID](#load-videoplaylist-from-url-or-id)
 - [Show Download Options](#downloads)
 - [Show Download Progress](#download-progress)
+- [Show Instances](#show-instances)
 - [Cancel Loading](#cancel-loading)
 - [Exit Page](#exit-page)
 
@@ -254,6 +262,11 @@ To view download options for an entry, press <kbd>y</kbd>. A popup will be shown
 To view the download progress, press <kbd>Shift</kbd>+<kbd>y</kbd>.
 
 A downloads page will be shown, where you can navigate between downloads using <kbd>Up</kbd> and <kbd>Down</kbd>. Press <kbd>x</kbd> to cancel an ongoing download.
+
+#### Show Instances
+To view a list of active instances, press <kbd>o</kbd>
+
+A popup will be shown with the instances list. Press <kbd>Enter</kbd> to select an instance.
 
 ## Application
 - **Suspend**: <kbd>Ctrl</kbd>+<kbd>z</kbd>
