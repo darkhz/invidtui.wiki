@@ -18,6 +18,7 @@ The supported command-line options are listed below. Click on each option to see
 - [--use-current-instance](#use-current-instance):  Use the current invidious instance to retrieve media.
 - [--video-res](#video-res):  Set the default video resolution. (default "720p")
 - [--ytdl-path](#ytdl-path):  Specify path to youtube-dl executable.
+- [--version](#version): Print version information.
 
 #### close-instances
 This option should mainly be used if another invidtui instance may be using the socket, if there was an application crash, or if an error pops up like this: `Error: Socket exists at /home/test/.config/invidtui/socket, is another instance running?`.
@@ -71,3 +72,6 @@ See [Authentication](https://github.com/darkhz/invidtui/wiki/Authentication) for
 
 #### ytdl-path
 This option can be used to specify paths to youtube-dl forks that are supported by MPV as well (yt-dlp or yt-dtlp_x86).
+
+#### version
+This option can be used to print the version information.

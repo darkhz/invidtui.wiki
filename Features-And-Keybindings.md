@@ -1,3 +1,7 @@
+# Menu
+To view most keybindings within the application, use the <kbd>Alt</kbd>+<kbd>m</kbd> key.<br />
+To navigate between menus, use the <kbd>Tab</kbd> key, and use the <kbd>Enter</kbd> key to select a menu option.
+
 ## Dashboard
 To load the dashboard, provided you are authenticated with the Invidious instance, press <kbd>Ctrl</kbd>+<kbd>d</kbd>. This keybinding works across all pages.
 
@@ -229,6 +233,8 @@ The following keybindings can be used to control various aspects of media playba
 - **Toggle mute mode**: <kbd>m</kbd>
 - **Toggle repeat modes (repeat-file, repeat-playlist)**: <kbd>l</kbd>
 - **Stop player**: <kbd>Shift</kbd>+<kbd>s</kbd>
+- **View track information**: <kbd>Alt</kbd>+<kbd>Space</kbd>
+- **Scroll track description**: <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Up</kbd>/<kbd>Down</kbd>
 
 #### Queue
 To open the play queue, press <kbd>p</kbd>.
@@ -242,7 +248,7 @@ The following keybindings work within the queue:
 - **Delete item from queue**: <kbd>d</kbd>
 
 #### History
-To view the play history, press <kbd>Ctrl</kbd>+<kbd>h</kbd>.
+To view the play history, press <kbd>Alt</kbd>+<kbd>h</kbd>.
 
 The following operations apply for the listed results:
 
@@ -270,7 +276,7 @@ A popup will be shown with the instances list. Press <kbd>Enter</kbd> to select 
 
 ## Application
 - **Suspend**: <kbd>Ctrl</kbd>+<kbd>z</kbd>
-- **Quit**: <kbd>q</kbd>
+- **Quit**: <kbd>Q</kbd>/<kbd>Ctrl</kbd>+<kbd>C</kbd>
 
 # Common Operations
 These operations are commonly available across different pages, and are to be used by placing the selector on a listed entry, for example a video search result on the search page, and pressing the required keybinding.
