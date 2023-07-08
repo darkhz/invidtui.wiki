@@ -28,7 +28,7 @@ The following operations apply for the listed results:
 #### Dashboard Playlists sub-page
 To create a new playlist, press <kbd>c</kbd>. This will open a new form, where you can set the name and privacy mode for your new playlist, and press <kbd>Enter</kbd> on the "Create" button to finish creating a playlist. Use <kbd>Tab</kbd> to move between form elements. To exit the form, press <kbd>Escape</kbd>.
 
-To edit a new playlist, press <kbd>c</kbd>. This will open a new form, where you can modify the name, description and privacy mode for your playlist, and press <kbd>Enter</kbd> on the "Edit" button to finish editing a playlist. Use <kbd>Tab</kbd> to move between form elements. To exit the form, press <kbd>Escape</kbd>.
+To edit a new playlist, press <kbd>e</kbd>. This will open a new form, where you can modify the name, description and privacy mode for your playlist, and press <kbd>Enter</kbd> on the "Edit" button to finish editing a playlist. Use <kbd>Tab</kbd> to move between form elements. To exit the form, press <kbd>Escape</kbd>.
 
 To remove a playlist, press <kbd>_</kbd>.
 
